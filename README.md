@@ -2,7 +2,7 @@
 
 A simple bookmark manager that runs entirely in your browser. Save links, add tags and notes, track what you've read, and search everything. There is no server and no account: your bookmarks stay in your browser.
 
-**Live demo:** https://your-username.github.io/stashbox/
+**Live demo:** https://DcoDe717.github.io/stashbox/
 
 ## Features
 
@@ -43,7 +43,7 @@ npx serve .
 1. Push these files to the root of a public repository.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/ (root)**, then click **Save**.
-4. After a minute or two, the site is live at `https://<your-username>.github.io/<repository-name>/`.
+4. After a minute or two, the site is live at `https://<DcoDe717>.github.io/<repository-name>/`.
 
 ## Project structure
 
@@ -61,3 +61,4 @@ app.js       Storage, search, filters, import and export
 ## License
 
 [MIT](LICENSE)
+
